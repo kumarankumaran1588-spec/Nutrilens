@@ -1,0 +1,9 @@
+# Rename this file to  local.properties  (Android Studio may already have created one
+# with your SDK path — just add the API key line to it, don't delete the sdk.dir line).
+#
+# 1) SDK path — Android Studio sets this automatically. Example:
+# sdk.dir=/Users/kumaran/Library/Android/sdk
+#
+# 2) Your Anthropic API key (get it from https://console.anthropic.com/ -> API Keys).
+#    This is injected into BuildConfig at compile time. Never commit this file to git.
+ANTHROPIC_API_KEY=sk-ant-your-key-here
